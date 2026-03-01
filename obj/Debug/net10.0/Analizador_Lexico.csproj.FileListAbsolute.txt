@@ -1,0 +1,14 @@
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\bin\Debug\net10.0\Analizador_Lexico.exe
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\bin\Debug\net10.0\Analizador_Lexico.deps.json
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\bin\Debug\net10.0\Analizador_Lexico.runtimeconfig.json
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\bin\Debug\net10.0\Analizador_Lexico.dll
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\bin\Debug\net10.0\Analizador_Lexico.pdb
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.AssemblyInfoInputs.cache
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.AssemblyInfo.cs
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.csproj.CoreCompileInputs.cache
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.dll
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\refint\Analizador_Lexico.dll
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.pdb
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\Analizador_Lexico.genruntimeconfig.cache
+C:\Users\chris\OneDrive\Desktop\UMG\Septimo Semestre\Compiladores\Analizador_Lexico\obj\Debug\net10.0\ref\Analizador_Lexico.dll
